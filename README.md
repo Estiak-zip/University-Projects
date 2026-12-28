@@ -24,6 +24,4 @@ I will continuously update this repository with coursework, lab projects, and ot
 - Java
 - Other language as I progress.
 
-## About
 
-This repository serves as a collection of my academic work, documenting my learning, practical experience, and programming journey throughout university.

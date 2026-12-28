@@ -22,6 +22,7 @@ I will continuously update this repository with coursework, lab projects, and ot
 - C
 - C++
 - Java
+- Other language as I progress.
 
 ## About
 
